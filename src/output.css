@@ -173,6 +173,9 @@
   .mt-\[40px\] {
     margin-top: 40px;
   }
+  .mt-\[50px\] {
+    margin-top: 50px;
+  }
   .flex {
     display: flex;
   }
@@ -271,6 +274,9 @@
   .text-7xl {
     font-size: var(--text-7xl);
     line-height: var(--tw-leading, var(--text-7xl--line-height));
+  }
+  .text-\[\#E4E4E4\] {
+    color: #E4E4E4;
   }
   .text-white {
     color: var(--color-white);
