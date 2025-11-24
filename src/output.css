@@ -12,6 +12,8 @@
     --spacing: 0.25rem;
     --text-2xl: 1.5rem;
     --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
     --text-5xl: 3rem;
@@ -210,6 +212,9 @@
   .h-\[56px\] {
     height: 56px;
   }
+  .h-\[250px\] {
+    height: 250px;
+  }
   .h-\[484px\] {
     height: 484px;
   }
@@ -218,6 +223,9 @@
   }
   .w-\[1px\] {
     width: 1px;
+  }
+  .w-\[9\] {
+    width: 9;
   }
   .w-\[24px\] {
     width: 24px;
@@ -290,6 +298,9 @@
   .bg-\[\#F9F6F5\] {
     background-color: #F9F6F5;
   }
+  .bg-\[\#FDF8F5\] {
+    background-color: #FDF8F5;
+  }
   .bg-amber-900 {
     background-color: var(--color-amber-900);
   }
@@ -311,6 +322,10 @@
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
   }
   .text-4xl {
     font-size: var(--text-4xl);
